@@ -46,6 +46,7 @@ PythonLearning/
 │   ├── Colab_Learning_Day14.ipynb
 │   ├── Colab_Learning_Day15.ipynb
 │   ├── Colab_Learning_Day16.ipynb
+│   ├── Colab_Learning_Day17.ipynb
 │   └── PythonLearning.md
 │
 └── (未來學習階段)
@@ -83,6 +84,8 @@ Day 14/2026.11.25： Python Functions（函式）
 Day 15/2026.11.26： Python Modules（模組）
 
 Day 16/2026.11.27： Python datetime 日期與時間模組
+
+Day 17/2026.12.05： Python 例外處理（Exception Handling）
 
 ## 🛠️ 使用工具
 
