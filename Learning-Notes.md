@@ -441,3 +441,39 @@ PythonLearning 🐍
   - %Y 和 %y 不一樣
     - %Y：四位數年份，例如 2026。
     - %y：兩位數年份，例如 26。
+### Day 17｜2026/12/05
+- **今天學到：**
+  - try / except 基本用法
+    - try：嘗試執行可能發生錯誤的程式。
+    - except：當程式發生錯誤時，執行指定的處理內容。
+  - ValueError
+    - 用途：處理不符合預期的資料值或格式。
+    - 例如使用 int() 將文字轉換成整數時，輸入無法轉換的內容就會發生 ValueError。
+  - ZeroDivisionError
+    - 用途：處理除數為零的錯誤。
+  - else
+    - 用途：當 try 區塊沒有發生錯誤時，才執行 else。
+  - finally
+    - 用途：不論程式有沒有發生錯誤，最後都會執行 finally。
+- **注意事項：**
+  - except 要放在 try 後面
+  - 多個 except 可以分別處理不同錯誤
+  - else 必須放在 except 後面
+    - else 不能放在 try 前面，也不能放在 finally 後面。
+  - finally 不代表程式一定成功： 即使發生錯誤，finally 仍會執行。它主要用於確保必要的收尾工作能夠執行，例如關閉檔案、釋放資源等。
+  - 注意縮排： try、except、else、finally 必須對齊。
+  - 不建議所有錯誤都使用空白 except，初學時就應該養成指定錯誤類型的習慣，這樣比較容易知道程式發生了什麼問題，也不會意外隱藏其他不預期的錯誤。
+- **重要觀念：**
+ - 五種結構的用途
+   - try	嘗試執行程式
+   - except	發生錯誤時處理
+   - ValueError	處理不符合預期的值或格式
+   - ZeroDivisionError	處理除數為零
+   - else	沒有發生錯誤時執行
+   - finally	最後一定執行
+- **今天容易搞錯的地方：**
+  - except 是處理錯誤，不是處理正常結果。
+  - else 只有在 try 沒有發生錯誤時才會執行。
+  - finally 不論是否發生錯誤都會執行。
+  - 多個 except 可以依照不同錯誤類型分別處理。
+  - if / elif / else 可以避免條件重疊。
