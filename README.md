@@ -31,6 +31,7 @@
 | Day 15 | Python Modules（模組）| ✅ 已完成 |
 | Day 16 | Python datetime 日期與時間模組 | ✅ 已完成 |
 | Day 17 | Python 例外處理（Exception Handling） | ✅ 已完成 |
+| Day 18 | Python 檔案讀寫（File Handling） | ✅ 已完成 |
 ## 📁 資料夾內容
 
 - 'Colab_Learning_Day01.ipynb'：Day 01 課程與練習
@@ -50,6 +51,7 @@
 - 'Colab_Learning_Day15.ipynb'：Day 15 課程與練習
 - 'Colab_Learning_Day16.ipynb'：Day 16 課程與練習
 - 'Colab_Learning_Day17.ipynb'：Day 17 課程與練習
+- 'Colab_Learning_Day18.ipynb'：Day 18 課程與練習
 - 'Learning-Notes.md'：每日學習紀錄與錯誤整理
 
 ## 🛠️ 使用工具
