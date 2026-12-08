@@ -90,6 +90,8 @@ Day 17/2026.12.05： Python 例外處理（Exception Handling）
 
 Day 18/2026.12.06： Python 檔案讀寫（File Handling）
 
+Day 19/2026.12.08： Python 的檔案與資料夾管理（File and Directory Management）
+
 ## 🛠️ 使用工具
 
 - Google Colab
