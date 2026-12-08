@@ -504,3 +504,58 @@ PythonLearning 🐍
     - "w" 覆蓋寫入
     - "a" 追加。
   - 優先使用 with open()： 它能自動關閉檔案，減少忘記 close() 的問題。
+### Day 19｜2026/12/08
+- **今天學到：**
+  - os 模組： os 是 Python 內建模組，可以讓 Python 與作業系統互動，管理檔案和資料夾。
+    - 使用前需要先匯入： import os
+  - os.getcwd() 取得目前工作目錄
+    - getcwd() 是 Get Current Working Directory 的縮寫。
+    - 可以取得目前 Python 程式的工作目錄。
+    - 在 Google Colab 中，常見的工作目錄是 /content。
+    - 沒有指定完整路徑時，Python 通常會在目前工作目錄中操作檔案。
+  - os.path.exists() 檢查是否存在： exists() 可以檢查指定路徑是否存在。
+  - os.mkdir() 建立資料夾： 執行後，會在目前工作目錄建立名為 Python練習 的資料夾。
+  - - 如果資料夾不存在，就會建立。
+    - 如果資料夾已經存在，再次建立會產生 FileExistsError。
+    - 可以先檢查再建立：
+    -import osif not os.path.exists("Python練習") : os.mkdir("Python練習") 這樣可以避免重複建立時發生錯誤。
+  - os.listdir() 列出資料夾內容
+    - istdir() 可以列出指定資料夾內的項目。
+    - 回傳結果是 List。
+    - 項目可能是檔案，也可能是資料夾。
+    - 如果沒有指定路徑，可以使用目前工作目錄。
+  - os.rename() 重新命名： os.rename() 是直接更改名稱，不是複製檔案或資料夾。原本資料夾裡的內容會保留。
+  - os.remove() 刪除檔案： 執行後，my_diary.txt 就會被刪除。
+    - os.remove() 用來刪除檔案。
+    - 不能用來刪除資料夾。
+    - 如果檔案不存在，會產生錯誤。
+    - 刪除前應確認檔案名稱及路徑。
+  - os.rmdir() 刪除資料夾： 執行後，會刪除名為 Python課程 的空資料夾。
+    - os.rmdir() 用來刪除資料夾。
+    - 只能刪除空資料夾。
+    - 如果資料夾裡還有檔案或其他資料夾，就會發生錯誤。
+  - os.path.isfile() 判斷是否為檔案： 如果存在，而且是檔案，就會回傳True ; 如果不是檔案，或路徑不存在，就會回傳 False。
+  - os.path.isdir() 判斷是否為資料夾: 如果存在且是資料夾會回串True ; 反之則回傳False。
+- **今天學到的指令總整理：**
+  -     指令	                  功能	                回傳結果或用途
+    - os.getcwd()         取得目前工作目錄	             路徑字串
+    - os.path.exists()	    檢查是否存在	            True / False
+    - os.mkdir()	          建立資料夾	                建立資料夾
+    - os.listdir()	       列出資料夾內容	              List
+    - os.rename()	           重新命名	                 更改名稱
+    - os.remove()	           刪除檔案	                 刪除檔案
+    - os.rmdir()	          刪除空資料夾	              刪除資料夾
+    - os.path.isfile()	   判斷是否為檔案	           True / False
+    - os.path.isdir()	     判斷是否為資料夾	         True / False
+- **注意事項：**
+  - remove() 和 rmdir() 不要搞混
+    - os.remove()	刪除檔案
+    - os.rmdir()	刪除空資料夾
+  - exists() 和 isfile()、isdir() 的差異
+    - exists()：確認路徑是否存在，不管是檔案還是資料夾。
+    - isfile()：確認路徑是否為檔案。
+    - isdir()：確認路徑是否為資料夾。
+- **重要觀念：**
+  - 檔案和資料夾是不同的東西： 雖然都可以使用 exists() 檢查是否存在，但刪除時必須使用不同指令。
+  - Python 可以管理檔案系統： 透過 os 模組，Python 不只能讀寫文字，也能建立資料夾、查看內容、重新命名和刪除項目。
+  - 操作前先檢查： 實際開發時，最好先使用 exists() 確認檔案或資料夾是否存在，再進行操作，減少錯誤。
